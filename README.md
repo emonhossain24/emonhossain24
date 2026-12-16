@@ -224,7 +224,7 @@ A curated selection of 14 projects from my 18 GitHub repositories, highlighting 
 
 </details>
 
-<sub>All 13 featured projects retain their source references. Private repository code is not embedded or exposed; no unverified project metrics are shown.</sub>
+<sub>All 14 featured projects retain their source references. Private repository code is not embedded or exposed; no unverified project metrics are shown.</sub>
 
 ---
 

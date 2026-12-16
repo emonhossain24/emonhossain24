@@ -178,13 +178,14 @@ Programming environments, analytical methods, project platforms and research res
 <!-- ================ PROJECTS: ALL CONNECTED REPOSITORIES, ANIMATED ================ -->
 ## 05 / Featured Repositories · Projects
 
-**17 Repositories · 13 Featured Projects**
+**18 Repositories · 14 Featured Projects**
 
-A curated selection of 13 projects from my 17 GitHub repositories, highlighting research, development and practical applications. Website links are included for projects with published sites.
+A curated selection of 14 projects from my 18 GitHub repositories, highlighting research, development and practical applications. Website links are included for projects with published sites.
 
 <details>
 <summary><b>Compact project directory · easy to navigate on mobile</b></summary>
 
+- [DualSurance](https://github.com/emonhossain24/DualSurance)
 - [Emon Portfolio](https://github.com/emonhossain24/Emon-Portfolio)
 - [Campus to Country](https://github.com/emonhossain24/campus-to-country)
 - [Key Derby](https://github.com/emonhossain24/Keyderby)
@@ -202,6 +203,7 @@ A curated selection of 13 projects from my 17 GitHub repositories, highlighting 
 </details>
 
 <table>
+<tr><td colspan="2" valign="top"><p><b><a href="https://github.com/emonhossain24/DualSurance">DualSurance</a></b> · <sub>Public · Featured first</sub></p><p>A constraint-aware hybrid SQL–HyDE framework for personalized life-insurance policy recommendations in Bangladesh. SQL eligibility rules filter unsuitable policies before AI-assisted ranking, with explanations and warnings.</p><p><a href="https://github.com/emonhossain24/DualSurance">⌘ Source repository</a></p></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/emonhossain24/Emon-Portfolio"><img src="assets/repos/emon-portfolio.svg" width="100%" alt="Animated project cover: Emon Portfolio"/></a><p><b><a href="https://github.com/emonhossain24/Emon-Portfolio">Emon Portfolio</a></b> · <sub>Public</sub></p><p>Personal research portfolio, selected work and editable content.</p><p><a href="https://github.com/emonhossain24/Emon-Portfolio">⌘ Source repository</a> · <a href="https://emon-portfolio-blond.vercel.app">🌐 Visit Website</a></p></td><td width="50%" valign="top"><a href="https://github.com/emonhossain24/campus-to-country"><img src="assets/repos/campus-to-country.svg" width="100%" alt="Animated project cover: Campus to Country"/></a><p><b><a href="https://github.com/emonhossain24/campus-to-country">Campus to Country</a></b> · <sub>Public</sub></p><p>Country and university research, comparison and application planning.</p><p><a href="https://github.com/emonhossain24/campus-to-country">⌘ Source repository</a> · <a href="https://campus-to-country.vercel.app">🌐 Visit Website</a></p></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/emonhossain24/Keyderby"><img src="assets/repos/keyderby.svg" width="100%" alt="Animated project cover: Key Derby typing races"/></a><p><b><a href="https://github.com/emonhossain24/Keyderby">Key Derby</a></b> · <sub>Public</sub></p><p>Timed typing challenges, 3,000 passages and multiplayer races.</p><p><a href="https://github.com/emonhossain24/Keyderby">⌘ Source repository</a> · <a href="https://keyderby.emon721.workers.dev/">🌐 Visit Website</a></p></td><td width="50%" valign="top"><a href="https://github.com/emonhossain24/visafund"><img src="assets/repos/visafund.svg" width="100%" alt="Animated project cover: VisaFund"/></a><p><b><a href="https://github.com/emonhossain24/visafund">VisaFund</a></b> · <sub>Public</sub></p><p>Funding preparation, financial planning and readiness tools.</p><p><a href="https://github.com/emonhossain24/visafund">⌘ Source repository</a> · <a href="https://visafund.fundhub.workers.dev">🌐 Visit Website</a></p></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/emonhossain24/Speak-Station"><img src="assets/repos/speaking-station-v2.svg" width="100%" alt="Animated project cover: Speaking Station"/></a><p><b><a href="https://github.com/emonhossain24/Speak-Station">Speaking Station</a></b> · <sub>Public</sub></p><p>IELTS speaking questions, recording practice and feedback.</p><p><a href="https://github.com/emonhossain24/Speak-Station">⌘ Source repository</a> · <a href="https://speak-station.emon721.workers.dev">🌐 Visit Website</a></p></td><td width="50%" valign="top"><a href="https://github.com/emonhossain24/Mouchak-AI-platform"><img src="assets/repos/mouchak-ai.svg" width="100%" alt="Animated project cover: Mouchak AI"/></a><p><b><a href="https://github.com/emonhossain24/Mouchak-AI-platform">Mouchak AI</a></b> · <sub>Public</sub></p><p>Bangla–English tool platform with specialized workspaces.</p><p><a href="https://github.com/emonhossain24/Mouchak-AI-platform">⌘ Source repository</a></p></td></tr>
@@ -243,7 +245,7 @@ A curated selection of 13 projects from my 17 GitHub repositories, highlighting 
 <!-- ================ GITHUB STATISTICS, CONTRIBUTIONS AND LANGUAGES ================ -->
 ## 07 / GitHub Statistics · Contribution Activity · Most Used Languages
 
-<img src="assets/github-snapshot.svg" width="100%" alt="Animated summary of 13 featured projects with links to GitHub contribution activity and repository languages"/>
+<img src="assets/github-snapshot.svg" width="100%" alt="Animated summary of 14 featured projects with links to GitHub contribution activity and repository languages"/>
 
 <table><tr>
 <td width="33%" valign="top"><b>GitHub Statistics</b><p><a href="https://github.com/emonhossain24?tab=repositories">Verified repository directory</a></p></td>
@@ -255,7 +257,7 @@ A curated selection of 13 projects from my 17 GitHub repositories, highlighting 
 <img src="https://img.shields.io/github/followers/emonhossain24?style=flat-square&label=GitHub%20Followers" alt="Live follower badge"/>
 </div>
 
-<sub>The 13-project showcase count is curated; GitHub's native profile shows current activity and the full repository directory. Languages vary across repositories.</sub>
+<sub>The 14-project showcase count is curated; GitHub's native profile shows current activity and the full repository directory. Languages vary across repositories.</sub>
 
 
 ---

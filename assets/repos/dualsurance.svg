@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="610" height="236" viewBox="0 0 610 236" role="img" aria-label="Animated DualSurance insurance recommendation framework project cover">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081827"/><stop offset="1" stop-color="#12364a"/></linearGradient>
+  <linearGradient id="accent" x2="1"><stop stop-color="#6bd6c2"/><stop offset="1" stop-color="#62a9e8"/></linearGradient>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#52778b" opacity=".18"/></pattern>
+</defs>
+<rect width="610" height="236" rx="9" fill="url(#bg)" stroke="#3a748d"/>
+<rect width="610" height="236" rx="9" fill="url(#grid)"/>
+<text x="23" y="32" fill="#79beae" font-family="monospace" font-size="12">REPOSITORY // DUALSURANCE</text>
+<text x="24" y="99" fill="#e8f2fb" font-family="Arial,sans-serif" font-weight="700" font-size="31">DualSurance</text>
+<text x="24" y="130" fill="#a6c9d8" font-family="monospace" font-size="12">SQL CONSTRAINTS  /  HYDE RANKING</text>
+<text x="24" y="211" fill="#829cb0" font-family="monospace" font-size="12">PUBLIC · INSURANCE POLICY RECOMMENDATION</text>
+<g transform="translate(370 43)">
+  <rect x="0" y="0" width="205" height="145" rx="13" fill="#102c3d" stroke="#4a93a0"/>
+  <rect x="15" y="14" width="175" height="29" rx="6" fill="#1d4658" stroke="#4a93a0"/>
+  <text x="26" y="33" fill="#bce8e0" font-family="monospace" font-size="10">ELIGIBILITY FILTER</text>
+  <path d="M102 44V58" stroke="#79beae" stroke-width="2" stroke-dasharray="3 3"><animate attributeName="stroke-dashoffset" values="0;12" dur="1s" repeatCount="indefinite"/></path>
+  <rect x="15" y="60" width="175" height="28" rx="6" fill="#1d4658" stroke="#4a93a0"/>
+  <text x="27" y="79" fill="#bce8e0" font-family="monospace" font-size="10">HYDE POLICY RANKING</text>
+  <path d="M102 89V103" stroke="#79beae" stroke-width="2" stroke-dasharray="3 3"><animate attributeName="stroke-dashoffset" values="0;12" dur="1s" begin=".35s" repeatCount="indefinite"/></path>
+  <rect x="15" y="105" width="175" height="27" rx="6" fill="#164b4d" stroke="#6bd6c2"/>
+  <text x="28" y="123" fill="#d8fff5" font-family="monospace" font-size="10">TOP POLICY MATCHES</text>
+  <circle cx="181" cy="74" r="4" fill="#6bd6c2"><animate attributeName="opacity" values=".25;1;.25" dur="1.8s" repeatCount="indefinite"/></circle>
+  <circle cx="181" cy="118" r="4" fill="#6bd6c2"><animate attributeName="opacity" values=".25;1;.25" dur="1.8s" begin=".6s" repeatCount="indefinite"/></circle>
+</g>
+<path d="M350 57C330 57 330 71 315 71" fill="none" stroke="url(#accent)" stroke-width="2" stroke-dasharray="4 7"><animate attributeName="stroke-dashoffset" values="0;-22" dur="2s" repeatCount="indefinite"/></path>
+<path d="M350 164C330 164 330 150 315 150" fill="none" stroke="url(#accent)" stroke-width="2" stroke-dasharray="4 7"><animate attributeName="stroke-dashoffset" values="0;-22" dur="2s" begin=".7s" repeatCount="indefinite"/></path>
+<circle cx="315" cy="71" r="4" fill="#6bd6c2"><animate attributeName="r" values="3;6;3" dur="1.8s" repeatCount="indefinite"/></circle>
+<circle cx="315" cy="150" r="4" fill="#62a9e8"><animate attributeName="r" values="3;6;3" dur="1.8s" begin=".6s" repeatCount="indefinite"/></circle>
+<path d="M20 225H584" stroke="#79beae" stroke-dasharray="4 13" opacity=".7"><animate attributeName="stroke-dashoffset" values="0;-68" dur="5s" repeatCount="indefinite"/></path>
+</svg>

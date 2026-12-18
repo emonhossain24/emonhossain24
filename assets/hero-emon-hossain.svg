@@ -55,16 +55,6 @@
  <path d="M21 24L46 10 71 24V57L46 72 21 57Z" fill="none" stroke="#d99d58" stroke-width="2"/>
  <text x="46" y="49" text-anchor="middle" fill="#f1c18a" font-family="Georgia,serif" font-size="22">EH</text>
 </g>
-<!-- lamp -->
-<g transform="translate(1040 45)">
- <path d="M-12 8Q0 -1 12 8L26 55H-26Z" fill="#171513" stroke="#b88652" stroke-width="2"/>
- <path d="M-26 55H26" stroke="#e6b878" stroke-width="4" stroke-linecap="round"/>
- <path d="M0 55V85" stroke="#8e6844" stroke-width="5"/>
- <ellipse cx="0" cy="93" rx="23" ry="5" fill="#5a3a22"/>
- <ellipse cx="0" cy="78" rx="88" ry="90" fill="url(#lampGlow)" opacity=".55">
-  <animate attributeName="opacity" values=".38;.62;.38" dur="4.5s" repeatCount="indefinite"/>
- </ellipse>
-</g>
 <!-- ambient light line animation -->
 <path d="M55 352H430" stroke="#f4b66d" stroke-width="2" opacity=".35">
  <animate attributeName="opacity" values=".15;.7;.15" dur="5s" repeatCount="indefinite"/>

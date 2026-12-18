@@ -8,7 +8,7 @@
 
 <!-- ================ HERO: REAL PORTRAIT, ANIMATED DESIGN ================ -->
 <div align="center">
-<a href="https://github.com/emonhossain24/emonhossain24/edit/main/README.md"><img src="assets/hero-emon-hossain.svg" alt="Animated Emon Hossain hero banner with a warm, refined workspace and Explore My Work link" width="100%" /></a>
+<a href="#05--featured-repositories--projects"><img src="assets/hero-emon-hossain.svg" alt="Animated Emon Hossain hero banner with a warm, refined workspace and Explore My Work link" width="100%" /></a>
 </div>
 
 <div align="center">

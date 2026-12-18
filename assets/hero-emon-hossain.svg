@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Hello, I'm Emon Hossain</title>
+<desc id="desc">A refined dark workspace with warm amber lighting, laptop, books, plant and an EH monogram mug. Explore My Work.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset=".52" stop-color="#17130f"/><stop offset="1" stop-color="#080a0d"/></linearGradient>
+ <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#211b16"/><stop offset="1" stop-color="#0d1015"/></linearGradient>
+ <linearGradient id="gold" x2="1"><stop stop-color="#8f4e1e"/><stop offset=".48" stop-color="#f4bd72"/><stop offset="1" stop-color="#9b5b27"/></linearGradient>
+ <linearGradient id="desk" x2="0" y2="1"><stop stop-color="#7b4b28"/><stop offset=".2" stop-color="#392416"/><stop offset="1" stop-color="#100e0c"/></linearGradient>
+ <radialGradient id="lampGlow"><stop stop-color="#ffc77e" stop-opacity=".42"/><stop offset="1" stop-color="#ffc77e" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1200" height="420" rx="18" fill="url(#bg)"/>
+<path d="M0 0H1200V420H0Z" fill="url(#panel)" opacity=".35"/>
+<!-- architectural details -->
+<path d="M800 0V290M845 0V290M1120 0V290" stroke="#5c4937" stroke-opacity=".22" stroke-width="3"/>
+<rect x="870" y="22" width="290" height="250" rx="5" fill="#101923" stroke="#4b3928" stroke-width="2"/>
+<path d="M884 35H1145V258H884Z" fill="#182330"/>
+<path d="M884 194L952 130 1010 176 1080 95 1145 151V258H884Z" fill="#25303a" opacity=".55"/>
+<path d="M884 70H1145M1012 35V258" stroke="#b48a5b" stroke-opacity=".12"/>
+<circle cx="1030" cy="92" r="115" fill="url(#lampGlow)" filter="url(#blur)"/>
+<!-- typography panel -->
+<path d="M55 70H540" stroke="url(#gold)" stroke-width="2" opacity=".9"/>
+<circle cx="55" cy="70" r="3" fill="#f5bd73"/>
+<circle cx="540" cy="70" r="3" fill="#f5bd73"/>
+<text x="58" y="166" fill="#f3e7d7" font-family="Georgia,serif" font-size="57" letter-spacing="-1">Hello, I’m</text>
+<text x="58" y="229" fill="#fff8ef" font-family="Georgia,serif" font-size="66" font-weight="bold" letter-spacing="-2">Emon Hossain</text>
+<rect x="58" y="266" width="270" height="58" rx="29" fill="#0d0e10" stroke="url(#gold)" stroke-width="2"/>
+<text x="87" y="302" fill="#f4d7b0" font-family="Arial,sans-serif" font-size="22">Explore My Work</text>
+<path d="M284 295h22m-8 -8 8 8 -8 8" fill="none" stroke="#f4bd72" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- desk -->
+<path d="M0 334Q270 319 530 333T1200 326V420H0Z" fill="url(#desk)"/>
+<path d="M0 338Q330 322 620 338T1200 331" fill="none" stroke="#d58a48" stroke-opacity=".5" stroke-width="3"/>
+<ellipse cx="705" cy="357" rx="265" ry="22" fill="#f2a957" opacity=".15" filter="url(#shadow)"/>
+<!-- books -->
+<g transform="translate(470 295)">
+ <rect x="0" y="15" width="155" height="19" rx="3" fill="#403022" stroke="#b47a43"/>
+ <rect x="9" y="-4" width="142" height="18" rx="3" fill="#171b1d" stroke="#a76a34"/>
+ <rect x="20" y="-22" width="125" height="17" rx="3" fill="#65452a" stroke="#d09a5e"/>
+ <path d="M18 4H139M10 23H145" stroke="#d7b18a" opacity=".55"/>
+</g>
+<!-- laptop -->
+<g>
+ <path d="M666 180Q670 170 683 170H928Q943 170 946 183L965 326H650Z" fill="#090b0e" stroke="#98704c" stroke-width="3"/>
+ <path d="M680 185H930L944 307H665Z" fill="#10151b"/>
+ <path d="M647 326H968L1000 343Q1004 348 991 351H624Q613 348 621 343Z" fill="#29221b" stroke="#a67a50" stroke-width="2"/>
+ <path d="M688 333H947" stroke="#6b5847" stroke-width="2"/>
+ <circle cx="805" cy="245" r="39" fill="#d9d9d9"/>
+ <path d="M805 211c-19 0-35 15-35 35 0 16 10 29 24 34 2 0 3-1 3-3v-7c-10 2-12-4-12-4-2-4-4-5-4-5-3-2 0-2 0-2 4 0 6 4 6 4 3 5 8 3 10 2 0-2 1-4 2-5-8-1-16-4-16-18 0-4 1-8 4-11-1-2-2-6 0-11 0 0 4-1 12 4a40 40 0 0 1 22 0c8-5 12-4 12-4 2 5 1 9 0 11 3 3 4 7 4 11 0 14-8 17-16 18 2 2 3 4 3 8v12c0 2 1 3 3 3 14-5 24-18 24-34 0-20-16-35-35-35Z" fill="#242424" transform="translate(0 1) scale(.88) translate(109 32)"/>
+</g>
+<!-- mug with monogram -->
+<g transform="translate(1020 276)">
+ <path d="M0 15Q0 0 13 0H80Q92 0 92 15V76Q92 88 80 88H13Q0 88 0 76Z" fill="#0b0c0e" stroke="#a87943" stroke-width="2"/>
+ <path d="M92 25Q124 19 121 47Q118 67 92 65" fill="none" stroke="#a87943" stroke-width="7"/>
+ <path d="M21 24L46 10 71 24V57L46 72 21 57Z" fill="none" stroke="#d99d58" stroke-width="2"/>
+ <text x="46" y="49" text-anchor="middle" fill="#f1c18a" font-family="Georgia,serif" font-size="22">EH</text>
+</g>
+<!-- lamp -->
+<g transform="translate(1040 45)">
+ <path d="M-12 8Q0 -1 12 8L26 55H-26Z" fill="#171513" stroke="#b88652" stroke-width="2"/>
+ <path d="M-26 55H26" stroke="#e6b878" stroke-width="4" stroke-linecap="round"/>
+ <path d="M0 55V85" stroke="#8e6844" stroke-width="5"/>
+ <ellipse cx="0" cy="93" rx="23" ry="5" fill="#5a3a22"/>
+ <ellipse cx="0" cy="78" rx="88" ry="90" fill="url(#lampGlow)" opacity=".55">
+  <animate attributeName="opacity" values=".38;.62;.38" dur="4.5s" repeatCount="indefinite"/>
+ </ellipse>
+</g>
+<!-- plant -->
+<g transform="translate(1148 247)" stroke="#62804c" stroke-width="5" stroke-linecap="round" fill="none">
+ <path d="M0 60Q-5 15 -30 -7M0 60Q8 9 29 -17M0 60Q-2 4 0 -28M0 60Q-22 25 -42 20"/>
+ <path d="M-30 -7Q-53 -29 -61 -5Q-48 11 -30 -7M29 -17Q54 -35 58 -10Q45 5 29 -17M0 -28Q-18 -52 0 -62Q18 -51 0 -28M-42 20Q-69 10 -66 35Q-50 43 -42 20" fill="#405a38" stroke-width="2"/>
+</g>
+<!-- ambient light line animation -->
+<path d="M55 352H430" stroke="#f4b66d" stroke-width="2" opacity=".35">
+ <animate attributeName="opacity" values=".15;.7;.15" dur="5s" repeatCount="indefinite"/>
+</path>
+<circle cx="430" cy="352" r="3" fill="#f4b66d"><animate attributeName="opacity" values=".2;1;.2" dur="3.8s" repeatCount="indefinite"/></circle>
+<rect x="1" y="1" width="1198" height="418" rx="17" fill="none" stroke="#a87a4d" stroke-opacity=".35" stroke-width="2"/>
+</svg>
